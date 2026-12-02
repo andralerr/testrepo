@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pelanggan &amp; Kurir — Go Wash.id Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="sidebar-atas">
+        <div class="sidebar-brand">
+          <div class="sidebar-logo-kiri">
+            <div class="logo-kotak logo-kotak-kecil">
+              <img src="../img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+            </div>
+            <span class="sidebar-brand-nama">Go Wash.id</span>
+          </div>
+          <span class="badge-portal-admin">Portal Admin</span>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Menu Admin">
+          <a href="dashboard.html" class="menu-item">
+            <img src="../img/icon-dashboard-abu.svg" alt="" width="18" height="18">
+            <span>Dashboard Utama</span>
+          </a>
+          <a href="kelola-mesin.html" class="menu-item">
+            <img src="../img/icon-mesin-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Mesin &amp; Pengering</span>
+          </a>
+          <a href="kelola-layanan.html" class="menu-item">
+            <img src="../img/icon-tag-abu.svg" alt="" width="18" height="18">
+            <span>Layanan &amp; Daftar Tarif</span>
+          </a>
+          <a href="pelanggan-kurir.html" class="menu-item aktif">
+            <img src="../img/icon-kurir-biru.svg" alt="" width="18" height="18">
+            <span>Pelanggan &amp; Kurir</span>
+          </a>
+          <a href="laporan-keuangan.html" class="menu-item">
+            <img src="../img/icon-grafik-abu.svg" alt="" width="18" height="18">
+            <span>Laporan Keuangan</span>
+          </a>
+          <a href="dashboard.html#antrean-pesanan" class="menu-item">
+            <img src="../img/icon-pesanan-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Pesanan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bawah">
+        <div class="kotak-outlet-sidebar">
+          <div class="outlet-sidebar-judul">
+            <img src="../img/icon-toko-biru.svg" alt="" width="15" height="15">
+            <span>Outlet Malang Pusat</span>
+          </div>
+          <p class="outlet-sidebar-jam">Buka 07.00–20.00 WIB</p>
+        </div>
+        <a href="../index.html" class="tombol-keluar">
+          <img src="../img/icon-keluar-merah.svg" alt="" width="15" height="15">
+          <span>Keluar Portal Admin</span>
+        </a>
+      </div>
+    </aside>
+
+    <main class="admin-konten">
+      <header class="admin-header">
+        <div>
+          <h1>Manajemen Data Pelanggan &amp; Kurir</h1>
+          <p>Pantau armada kurir penjemputan 30 menit dan riwayat member terdaftar.</p>
+        </div>
+
+        <a href="tambah-kurir.html" class="tombol-admin-biru">
+          <img src="../img/icon-tambah-putih.svg" alt="" width="15" height="15">
+          <span>Tambah Kurir</span>
+        </a>
+      </header>
+
+      <section class="panel-putih">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-judul">Status Armada Kurir Aktif</h2>
+            <p class="teks-sub">Pemantauan posisi kurir jemput-antar di area layanan outlet.</p>
+          </div>
+          <span class="badge-hijau">3 Armada Online</span>
+        </div>
+
+        <div class="kurir-grid">
+          <article class="card-kurir">
+            <div>
+              <span class="badge-hijau">
+                <span class="dot dot-hijau"></span>
+                <span>Standby &bull; Siap Jemput</span>
+              </span>
+            </div>
+
+            <div class="kurir-profil">
+              <div class="kurir-avatar kurir-avatar-abu">
+                <img src="../img/icon-truk-gelap.svg" alt="" width="18" height="18">
+              </div>
+              <div>
+                <div class="teks-tebal">Rizky Aditya (Kurir #01)</div>
+                <div class="teks-sub">Motor Box &bull; N 4821 AB</div>
+              </div>
+            </div>
+
+            <div class="kurir-footer">
+              <img src="../img/icon-cek-hijau.svg" alt="" width="15" height="15">
+              <span class="teks-hijau-kecil">Siap jemput &le; 30 menit</span>
+            </div>
+          </article>
+
+          <article class="card-kurir">
+            <div>
+              <span class="badge-biru-muda">
+                <span class="dot dot-biru"></span>
+                <span>Sedang Pickup &bull; #GW-202608</span>
+              </span>
+            </div>
+
+            <div class="kurir-profil">
+              <div class="kurir-avatar kurir-avatar-biru">
+                <img src="../img/icon-truk-utama.svg" alt="" width="18" height="18">
+              </div>
+              <div>
+                <div class="teks-tebal">Dimas Pratama (Kurir #02)</div>
+                <div class="teks-sub">Motor Box &bull; N 3190 CD</div>
+              </div>
+            </div>
+
+            <div class="kurir-footer">
+              <img src="../img/icon-waktu-utama.svg" alt="" width="15" height="15">
+              <span class="teks-biru-kecil">Est. tiba di outlet 10 mnt</span>
+            </div>
+          </article>
+
+          <article class="card-kurir">
+            <div>
+              <span class="badge-amber">
+                <span class="dot dot-amber"></span>
+                <span>Mengantar Pesanan &bull; #GW-202602</span>
+              </span>
+            </div>
+
+            <div class="kurir-profil">
+              <div class="kurir-avatar kurir-avatar-amber">
+                <img src="../img/icon-truk-amber.svg" alt="" width="18" height="18">
+              </div>
+              <div>
+                <div class="teks-tebal">Fajar Hidayat (Kurir #03)</div>
+                <div class="teks-sub">Mobil Blind Van &bull; N 1109 EF</div>
+              </div>
+            </div>
+
+            <div class="kurir-footer">
+              <img src="../img/icon-waktu-amber.svg" alt="" width="15" height="15">
+              <span>Menuju Sawojajar Blok D9</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel-putih-tabel">
+        <div class="panel-header panel-header-border">
+          <div class="baris-inline">
+            <h2 class="panel-judul">Daftar Pelanggan Terdaftar</h2>
+            <span class="badge-biru-muda">142 Member</span>
+          </div>
+
+          <div class="cari-cepat">
+            <img src="../img/icon-cari-abu.svg" alt="" width="16" height="16">
+            <input type="text" placeholder="Cari nama atau nomor HP..." aria-label="Cari nama atau nomor HP pelanggan">
+          </div>
+        </div>
+
+        <div class="tabel-scroll">
+          <table class="tabel-admin">
+            <thead>
+              <tr>
+                <th>Pelanggan</th>
+                <th>Nomor WhatsApp</th>
+                <th>Alamat Utama</th>
+                <th>Total Order</th>
+                <th>Status</th>
+                <th class="rata-kanan">Aksi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="layanan-sel">
+                    <div class="avatar-inisial">BS</div>
+                    <div>
+                      <div class="teks-tebal">Budi Santoso</div>
+                      <div class="teks-sub">budi.santoso@email.com</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="teks-mono">0812-3456-7890</span></td>
+                <td><span class="teks-sub">Jl. Soekarno Hatta No. 12, Malang</span></td>
+                <td><span class="teks-mono">14 Order</span></td>
+                <td><span class="badge-hijau">Member Aktif</span></td>
+                <td class="rata-kanan">
+                  <a href="dashboard.html#antrean-pesanan" class="tombol-aksi-kecil">Detail</a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="layanan-sel">
+                    <div class="avatar-inisial">SA</div>
+                    <div>
+                      <div class="teks-tebal">Siti Aminah</div>
+                      <div class="teks-sub">siti.aminah@email.com</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="teks-mono">0813-9821-4402</span></td>
+                <td><span class="teks-sub">Jl. Ijen Nirwana Blok B4, Malang</span></td>
+                <td><span class="teks-mono">9 Order</span></td>
+                <td><span class="badge-hijau">Member Aktif</span></td>
+                <td class="rata-kanan">
+                  <a href="dashboard.html#antrean-pesanan" class="tombol-aksi-kecil">Detail</a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="layanan-sel">
+                    <div class="avatar-inisial">NP</div>
+                    <div>
+                      <div class="teks-tebal">Nadia Putri</div>
+                      <div class="teks-sub">nadia.putri@email.com</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="teks-mono">0857-2210-9914</span></td>
+                <td><span class="teks-sub">Jl. Veteran Dalam No. 8, Malang</span></td>
+                <td><span class="teks-mono">6 Order</span></td>
+                <td><span class="badge-hijau">Member Aktif</span></td>
+                <td class="rata-kanan">
+                  <a href="dashboard.html#antrean-pesanan" class="tombol-aksi-kecil">Detail</a>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="layanan-sel">
+                    <div class="avatar-inisial">AP</div>
+                    <div>
+                      <div class="teks-tebal">Andi Pratama</div>
+                      <div class="teks-sub">andi.pratama@email.com</div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="teks-mono">0819-4501-3328</span></td>
+                <td><span class="teks-sub">Perum Sawojajar Blok D9, Malang</span></td>
+                <td><span class="teks-mono">3 Order</span></td>
+                <td><span class="badge-abu">Reguler</span></td>
+                <td class="rata-kanan">
+                  <a href="dashboard.html#antrean-pesanan" class="tombol-aksi-kecil">Detail</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Mesin &amp; Pengering — Go Wash.id Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="sidebar-atas">
+        <div class="sidebar-brand">
+          <div class="sidebar-logo-kiri">
+            <div class="logo-kotak logo-kotak-kecil">
+              <img src="../img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+            </div>
+            <span class="sidebar-brand-nama">Go Wash.id</span>
+          </div>
+          <span class="badge-portal-admin">Portal Admin</span>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Menu Admin">
+          <a href="dashboard.html" class="menu-item">
+            <img src="../img/icon-dashboard-abu.svg" alt="" width="18" height="18">
+            <span>Dashboard Utama</span>
+          </a>
+          <a href="kelola-mesin.html" class="menu-item aktif">
+            <img src="../img/icon-mesin-biru.svg" alt="" width="18" height="18">
+            <span>Kelola Mesin &amp; Pengering</span>
+          </a>
+          <a href="kelola-layanan.html" class="menu-item">
+            <img src="../img/icon-tag-abu.svg" alt="" width="18" height="18">
+            <span>Layanan &amp; Daftar Tarif</span>
+          </a>
+          <a href="pelanggan-kurir.html" class="menu-item">
+            <img src="../img/icon-kurir-abu.svg" alt="" width="18" height="18">
+            <span>Pelanggan &amp; Kurir</span>
+          </a>
+          <a href="laporan-keuangan.html" class="menu-item">
+            <img src="../img/icon-grafik-abu.svg" alt="" width="18" height="18">
+            <span>Laporan Keuangan</span>
+          </a>
+          <a href="dashboard.html#antrean-pesanan" class="menu-item">
+            <img src="../img/icon-pesanan-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Pesanan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bawah">
+        <div class="kotak-outlet-sidebar">
+          <div class="outlet-sidebar-judul">
+            <img src="../img/icon-toko-biru.svg" alt="" width="15" height="15">
+            <span>Outlet Malang Pusat</span>
+          </div>
+          <p class="outlet-sidebar-jam">Buka 07.00–20.00 WIB</p>
+        </div>
+        <a href="../index.html" class="tombol-keluar">
+          <img src="../img/icon-keluar-merah.svg" alt="" width="15" height="15">
+          <span>Keluar Portal Admin</span>
+        </a>
+      </div>
+    </aside>
+
+    <main class="admin-konten">
+      <header class="admin-header">
+        <div>
+          <h1>Kelola Mesin Cuci &amp; Pengering</h1>
+          <p>Pantau siklus cuci dan pastikan setiap drum steril dengan standar 1 mesin 1 customer.</p>
+        </div>
+
+        <a href="tambah-mesin.html" class="tombol-admin-biru">
+          <img src="../img/icon-tambah-putih.svg" alt="" width="15" height="15">
+          <span>Tambah Unit Mesin</span>
+        </a>
+      </header>
+
+      <section class="kpi-grid-3" aria-label="Statistik mesin">
+        <div class="kpi-card kpi-card-bulat">
+          <div class="kpi-baris">
+            <div class="kolom-kecil">
+              <span class="kpi-label">Total Unit Mesin</span>
+              <span class="kpi-angka">15 Unit</span>
+            </div>
+            <div class="ikon-kpi-box ikon-kpi-abu">
+              <img src="../img/icon-mesin-gelap.svg" alt="" width="20" height="20">
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-card kpi-card-bulat">
+          <div class="kpi-baris">
+            <div class="kolom-kecil">
+              <span class="kpi-label">Sedang Beroperasi</span>
+              <span class="kpi-angka kpi-angka-biru">11 Mesin</span>
+            </div>
+            <div class="ikon-kpi-box ikon-kpi-biru">
+              <img src="../img/icon-putar-biru.svg" alt="" width="20" height="20">
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-card kpi-card-bulat">
+          <div class="kpi-baris">
+            <div class="kolom-kecil">
+              <span class="kpi-label">Kosong &amp; Steril (Siap)</span>
+              <span class="kpi-angka kpi-angka-hijau">4 Mesin</span>
+            </div>
+            <div class="ikon-kpi-box ikon-kpi-hijau">
+              <img src="../img/icon-selesai-hijau.svg" alt="" width="20" height="20">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mesin-detail-grid" aria-label="Daftar unit mesin cuci">
+        <article class="card-mesin card-mesin-aktif">
+          <div class="card-mesin-atas">
+            <div class="kpi-baris">
+              <div>
+                <h2>Mesin Cuci #01</h2>
+                <p class="teks-sub">Kapasitas 10 kg</p>
+              </div>
+              <span class="badge-biru-solid">Aktif</span>
+            </div>
+
+            <div class="kotak-order-mesin">
+              <span class="teks-tebal">Budi Santoso</span>
+              <span class="teks-mono-biru">#GW-202604</span>
+            </div>
+
+            <div class="progres-blok">
+              <div class="progres-info">
+                <span>Progres Siklus Cuci</span>
+                <span class="teks-biru-kecil">Sisa 25 menit</span>
+              </div>
+              <div class="progres-bar">
+                <div class="progres-isi progres-62"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-mesin-footer">
+            <span class="teks-sub">1 mesin 1 customer</span>
+            <a href="kelola-mesin.html" class="tombol-aksi-kecil">Tandai Selesai</a>
+          </div>
+        </article>
+
+        <article class="card-mesin card-mesin-aktif">
+          <div class="card-mesin-atas">
+            <div class="kpi-baris">
+              <div>
+                <h2>Mesin Cuci #02</h2>
+                <p class="teks-sub">Kapasitas 10 kg</p>
+              </div>
+              <span class="badge-biru-solid">Aktif</span>
+            </div>
+
+            <div class="kotak-order-mesin">
+              <span class="teks-tebal">Siti Aminah</span>
+              <span class="teks-mono-biru">#GW-202605</span>
+            </div>
+
+            <div class="progres-blok">
+              <div class="progres-info">
+                <span>Progres Siklus Cuci</span>
+                <span class="teks-biru-kecil">Sisa 40 menit</span>
+              </div>
+              <div class="progres-bar">
+                <div class="progres-isi progres-35"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-mesin-footer">
+            <span class="teks-sub">1 mesin 1 customer</span>
+            <a href="kelola-mesin.html" class="tombol-aksi-kecil">Tandai Selesai</a>
+          </div>
+        </article>
+
+        <article class="card-mesin">
+          <div class="card-mesin-atas">
+            <div class="kpi-baris">
+              <div>
+                <h2>Mesin Cuci #03</h2>
+                <p class="teks-sub">Kapasitas 15 kg</p>
+              </div>
+              <span class="badge-hijau">Kosong &amp; Steril</span>
+            </div>
+
+            <div class="kotak-steril-mesin">
+              <span class="kotak-steril-judul">Drum Telah Disterilisasi</span>
+              <p class="kotak-steril-desc">Siap menerima order kiloan besar atau bed cover.</p>
+            </div>
+          </div>
+
+          <div class="card-mesin-footer">
+            <span class="teks-hijau-kecil">Tersedia</span>
+            <a href="alokasi-mesin.html" class="tombol-admin-biru">Alokasi Pesanan</a>
+          </div>
+        </article>
+
+        <article class="card-mesin card-mesin-aktif">
+          <div class="card-mesin-atas">
+            <div class="kpi-baris">
+              <div>
+                <h2>Mesin Cuci #04</h2>
+                <p class="teks-sub">Kapasitas 10 kg</p>
+              </div>
+              <span class="badge-biru-solid">Aktif</span>
+            </div>
+
+            <div class="kotak-order-mesin">
+              <span class="teks-tebal">Nadia Putri</span>
+              <span class="teks-mono-biru">#GW-202607</span>
+            </div>
+
+            <div class="progres-blok">
+              <div class="progres-info">
+                <span>Progres Siklus Cuci</span>
+                <span class="teks-biru-kecil">Sisa 12 menit</span>
+              </div>
+              <div class="progres-bar">
+                <div class="progres-isi progres-82"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-mesin-footer">
+            <span class="teks-sub">1 mesin 1 customer</span>
+            <a href="kelola-mesin.html" class="tombol-aksi-kecil">Tandai Selesai</a>
+          </div>
+        </article>
+
+        <article class="card-mesin">
+          <div class="card-mesin-atas">
+            <div class="kpi-baris">
+              <div>
+                <h2>Mesin Cuci #05</h2>
+                <p class="teks-sub">Kapasitas 15 kg</p>
+              </div>
+              <span class="badge-hijau">Kosong &amp; Steril</span>
+            </div>
+
+            <div class="kotak-steril-mesin">
+              <span class="kotak-steril-judul">Drum Telah Disterilisasi</span>
+              <p class="kotak-steril-desc">Siap menerima order kiloan besar atau bed cover.</p>
+            </div>
+          </div>
+
+          <div class="card-mesin-footer">
+            <span class="teks-hijau-kecil">Tersedia</span>
+            <a href="alokasi-mesin.html" class="tombol-admin-biru">Alokasi Pesanan</a>
+          </div>
+        </article>
+
+        <article class="card-mesin card-mesin-aktif">
+          <div class="card-mesin-atas">
+            <div class="kpi-baris">
+              <div>
+                <h2>Mesin Cuci #06</h2>
+                <p class="teks-sub">Kapasitas 12 kg</p>
+              </div>
+              <span class="badge-biru-solid">Aktif</span>
+            </div>
+
+            <div class="kotak-order-mesin">
+              <span class="teks-tebal">Clara Wijaya</span>
+              <span class="teks-mono-biru">#GW-202599</span>
+            </div>
+
+            <div class="progres-blok">
+              <div class="progres-info">
+                <span>Progres Siklus Cuci</span>
+                <span class="teks-biru-kecil">Sisa 18 menit</span>
+              </div>
+              <div class="progres-bar">
+                <div class="progres-isi progres-74"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-mesin-footer">
+            <span class="teks-sub">1 mesin 1 customer</span>
+            <a href="kelola-mesin.html" class="tombol-aksi-kecil">Tandai Selesai</a>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

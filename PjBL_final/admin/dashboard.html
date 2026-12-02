@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Operasional Admin — Go Wash.id</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="sidebar-atas">
+        <div class="sidebar-brand">
+          <div class="sidebar-logo-kiri">
+            <div class="logo-kotak logo-kotak-kecil">
+              <img src="../img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+            </div>
+            <span class="sidebar-brand-nama">Go Wash.id</span>
+          </div>
+          <span class="badge-portal-admin">Portal Admin</span>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Menu Admin">
+          <a href="dashboard.html" class="menu-item aktif">
+            <img src="../img/icon-dashboard-biru.svg" alt="" width="18" height="18">
+            <span>Dashboard Utama</span>
+          </a>
+          <a href="kelola-mesin.html" class="menu-item">
+            <img src="../img/icon-mesin-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Mesin &amp; Pengering</span>
+          </a>
+          <a href="kelola-layanan.html" class="menu-item">
+            <img src="../img/icon-tag-abu.svg" alt="" width="18" height="18">
+            <span>Layanan &amp; Daftar Tarif</span>
+          </a>
+          <a href="pelanggan-kurir.html" class="menu-item">
+            <img src="../img/icon-kurir-abu.svg" alt="" width="18" height="18">
+            <span>Pelanggan &amp; Kurir</span>
+          </a>
+          <a href="laporan-keuangan.html" class="menu-item">
+            <img src="../img/icon-grafik-abu.svg" alt="" width="18" height="18">
+            <span>Laporan Keuangan</span>
+          </a>
+          <a href="#antrean-pesanan" class="menu-item">
+            <img src="../img/icon-pesanan-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Pesanan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bawah">
+        <div class="kotak-outlet-sidebar">
+          <div class="outlet-sidebar-judul">
+            <img src="../img/icon-toko-biru.svg" alt="" width="15" height="15">
+            <span>Outlet Malang Pusat</span>
+          </div>
+          <p class="outlet-sidebar-jam">Buka 07.00–20.00 WIB</p>
+        </div>
+        <a href="../index.html" class="tombol-keluar">
+          <img src="../img/icon-keluar-merah.svg" alt="" width="15" height="15">
+          <span>Keluar Portal Admin</span>
+        </a>
+      </div>
+    </aside>
+
+    <main class="admin-konten">
+      <header class="admin-header">
+        <div>
+          <h1>Dashboard Operasional</h1>
+          <p>Pantau kapasitas mesin, antrean cucian, dan pembayaran QRIS secara real-time.</p>
+        </div>
+
+        <div class="admin-aksi-grup">
+          <select class="select-cabang" aria-label="Pilih cabang outlet">
+            <option>Outlet Malang Pusat</option>
+            <option>Go Wash Kemang Timur</option>
+            <option>Go Wash Tebet Barat Raya</option>
+            <option>Go Wash Dago Bandung</option>
+          </select>
+
+          <div class="cari-cepat">
+            <img src="../img/icon-cari-abu.svg" alt="" width="16" height="16">
+            <input type="text" placeholder="Cari kode order / nama..." aria-label="Cari kode order atau nama pelanggan">
+          </div>
+
+          <a href="../pesan.html" class="tombol-admin-biru">
+            <img src="../img/icon-tambah-putih.svg" alt="" width="15" height="15">
+            <span>Pesanan Baru</span>
+          </a>
+        </div>
+      </header>
+
+      <section class="kpi-grid-4" aria-label="Ringkasan operasional">
+        <div class="kpi-card">
+          <span class="kpi-label">Total Pesanan Hari Ini</span>
+          <div class="kpi-baris">
+            <span class="kpi-angka">28 Order</span>
+            <span class="badge-hijau">+12% hari ini</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-baris">
+            <span class="kpi-label">Kapasitas Mesin (1 Mesin 1 Customer)</span>
+            <span class="teks-biru-kecil">73%</span>
+          </div>
+          <span class="kpi-angka kpi-angka-biru">11 / 15 Mesin</span>
+          <div class="progres-bar">
+            <div class="progres-isi progres-73"></div>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">Antrean Menunggu</span>
+          <div class="kpi-baris">
+            <span class="kpi-angka">4 Order</span>
+            <span class="badge-amber">Perlu alokasi</span>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">Omzet QRIS Hari Ini</span>
+          <div class="kpi-baris">
+            <span class="kpi-angka kpi-angka-hijau">Rp 1.850.000</span>
+            <span class="teks-hijau-kecil">100% Cashless</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel-putih">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-judul">Monitor Status Mesin Cuci Real-Time</h2>
+            <p class="teks-sub">Standar higienis 1 mesin eksklusif untuk 1 pelanggan tanpa dicampur.</p>
+          </div>
+          <a href="kelola-mesin.html" class="link-biru">Lihat Semua 15 Mesin &rarr;</a>
+        </div>
+
+        <div class="mesin-mini-grid">
+          <div class="mesin-mini-card mesin-mini-aktif">
+            <div class="mesin-mini-atas">
+              <span class="mesin-mini-nama">Mesin #01</span>
+              <span class="badge-biru-solid">Aktif</span>
+            </div>
+            <div>
+              <p class="teks-mono-biru">#GW-202604</p>
+              <p class="mesin-mini-sisa">Sisa 25 mnt</p>
+            </div>
+          </div>
+
+          <div class="mesin-mini-card mesin-mini-aktif">
+            <div class="mesin-mini-atas">
+              <span class="mesin-mini-nama">Mesin #02</span>
+              <span class="badge-biru-solid">Aktif</span>
+            </div>
+            <div>
+              <p class="teks-mono-biru">#GW-202605</p>
+              <p class="mesin-mini-sisa">Sisa 40 mnt</p>
+            </div>
+          </div>
+
+          <div class="mesin-mini-card mesin-mini-kosong">
+            <div class="mesin-mini-atas">
+              <span class="mesin-mini-nama">Mesin #03</span>
+              <span class="badge-hijau">Kosong</span>
+            </div>
+            <div>
+              <p class="teks-sub">Standby higienis</p>
+              <a href="alokasi-mesin.html" class="link-biru">Siap alokasi</a>
+            </div>
+          </div>
+
+          <div class="mesin-mini-card mesin-mini-aktif">
+            <div class="mesin-mini-atas">
+              <span class="mesin-mini-nama">Mesin #04</span>
+              <span class="badge-biru-solid">Aktif</span>
+            </div>
+            <div>
+              <p class="teks-mono-biru">#GW-202606</p>
+              <p class="mesin-mini-sisa">Sisa 12 mnt</p>
+            </div>
+          </div>
+
+          <div class="mesin-mini-card mesin-mini-kosong">
+            <div class="mesin-mini-atas">
+              <span class="mesin-mini-nama">Mesin #05</span>
+              <span class="badge-hijau">Kosong</span>
+            </div>
+            <div>
+              <p class="teks-sub">Standby higienis</p>
+              <a href="alokasi-mesin.html" class="link-biru">Siap alokasi</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="antrean-pesanan" class="panel-putih-tabel">
+        <div class="panel-header panel-header-border">
+          <div>
+            <h2 class="panel-judul">Kelola Antrean &amp; Reservasi Pelanggan</h2>
+            <p class="teks-sub">Perbarui status cucian agar pelanggan melihat progres real-time.</p>
+          </div>
+
+          <div class="filter-pills">
+            <a href="#antrean-pesanan" class="pill-filter aktif">Semua (28)</a>
+            <a href="#antrean-pesanan" class="pill-filter">Menunggu Pickup</a>
+            <a href="#antrean-pesanan" class="pill-filter">Sedang Dicuci</a>
+            <a href="#antrean-pesanan" class="pill-filter">Setrika &amp; Lipat</a>
+            <a href="#antrean-pesanan" class="pill-filter">Selesai</a>
+          </div>
+        </div>
+
+        <div class="tabel-scroll">
+          <table class="tabel-admin">
+            <thead>
+              <tr>
+                <th>Kode &amp; Waktu</th>
+                <th>Pelanggan &amp; Alamat</th>
+                <th>Layanan &amp; Catatan</th>
+                <th>Berat &amp; Pembayaran</th>
+                <th class="rata-kanan">Status &amp; Aksi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="teks-mono">#GW-202604</div>
+                  <div class="teks-sub">10.15 WIB</div>
+                </td>
+                <td>
+                  <div class="teks-tebal">Budi Santoso</div>
+                  <div class="teks-sub">Jl. Soekarno Hatta No. 12</div>
+                </td>
+                <td>
+                  <div class="baris-inline">
+                    <span class="teks-tebal">Cuci Kering Gosok</span>
+                    <span class="badge-amber">Quick 3 Jam</span>
+                  </div>
+                  <div class="teks-sub">Catatan: Barang Berharga</div>
+                </td>
+                <td>
+                  <div class="teks-mono">4 kg &bull; Rp 64.000</div>
+                  <span class="badge-hijau">Lunas QRIS</span>
+                </td>
+                <td class="rata-kanan">
+                  <div class="aksi-baris">
+                    <select class="select-status" aria-label="Status pesanan GW-202604">
+                      <option>Menunggu Pickup</option>
+                      <option selected>Sedang Dicuci</option>
+                      <option>Setrika &amp; Lipat</option>
+                      <option>Siap Antar</option>
+                      <option>Selesai</option>
+                    </select>
+                    <a href="../status.html" class="tombol-ikon-kecil" title="Lihat detail pesanan">
+                      <img src="../img/icon-mata-abu.svg" alt="Detail" width="16" height="16">
+                    </a>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="teks-mono">#GW-202605</div>
+                  <div class="teks-sub">10.28 WIB</div>
+                </td>
+                <td>
+                  <div class="teks-tebal">Siti Aminah</div>
+                  <div class="teks-sub">Jl. Ijen Nirwana Blok B4</div>
+                </td>
+                <td>
+                  <div class="baris-inline">
+                    <span class="teks-tebal">Cuci Kering Lipat</span>
+                    <span class="badge-biru-muda">Express 6 Jam</span>
+                  </div>
+                  <div class="teks-sub">Catatan: Pakaian Luntur</div>
+                </td>
+                <td>
+                  <div class="teks-mono">5 kg &bull; Rp 45.000</div>
+                  <span class="badge-hijau">Lunas QRIS</span>
+                </td>
+                <td class="rata-kanan">
+                  <div class="aksi-baris">
+                    <select class="select-status" aria-label="Status pesanan GW-202605">
+                      <option>Menunggu Pickup</option>
+                      <option selected>Sedang Dicuci</option>
+                      <option>Setrika &amp; Lipat</option>
+                      <option>Siap Antar</option>
+                      <option>Selesai</option>
+                    </select>
+                    <a href="../status.html" class="tombol-ikon-kecil" title="Lihat detail pesanan">
+                      <img src="../img/icon-mata-abu.svg" alt="Detail" width="16" height="16">
+                    </a>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="teks-mono">#GW-202607</div>
+                  <div class="teks-sub">10.42 WIB</div>
+                </td>
+                <td>
+                  <div class="teks-tebal">Nadia Putri</div>
+                  <div class="teks-sub">Jl. Veteran Dalam No. 8</div>
+                </td>
+                <td>
+                  <div class="baris-inline">
+                    <span class="teks-tebal">Cuci Kering Gosok</span>
+                    <span class="badge-amber">Quick 3 Jam</span>
+                  </div>
+                  <div class="teks-sub">Catatan: Langsung Kirim</div>
+                </td>
+                <td>
+                  <div class="teks-mono">3 kg &bull; Rp 52.800</div>
+                  <span class="badge-hijau">Lunas QRIS</span>
+                </td>
+                <td class="rata-kanan">
+                  <div class="aksi-baris">
+                    <select class="select-status" aria-label="Status pesanan GW-202607">
+                      <option selected>Menunggu Pickup</option>
+                      <option>Sedang Dicuci</option>
+                      <option>Setrika &amp; Lipat</option>
+                      <option>Siap Antar</option>
+                      <option>Selesai</option>
+                    </select>
+                    <a href="../status.html" class="tombol-ikon-kecil" title="Lihat detail pesanan">
+                      <img src="../img/icon-mata-abu.svg" alt="Detail" width="16" height="16">
+                    </a>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="teks-mono">#GW-202602</div>
+                  <div class="teks-sub">09.10 WIB</div>
+                </td>
+                <td>
+                  <div class="teks-tebal">Andi Pratama</div>
+                  <div class="teks-sub">Perum Sawojajar Blok D9</div>
+                </td>
+                <td>
+                  <div class="baris-inline">
+                    <span class="teks-tebal">Cuci Bed Cover</span>
+                    <span class="badge-abu">Reguler 3 Hari</span>
+                  </div>
+                  <div class="teks-sub">Catatan: Vacuum sealed rapi</div>
+                </td>
+                <td>
+                  <div class="teks-mono">1 pcs &bull; Rp 35.000</div>
+                  <span class="badge-hijau">Lunas QRIS</span>
+                </td>
+                <td class="rata-kanan">
+                  <div class="aksi-baris">
+                    <select class="select-status" aria-label="Status pesanan GW-202602">
+                      <option>Menunggu Pickup</option>
+                      <option>Sedang Dicuci</option>
+                      <option selected>Setrika &amp; Lipat</option>
+                      <option>Siap Antar</option>
+                      <option>Selesai</option>
+                    </select>
+                    <a href="../status.html" class="tombol-ikon-kecil" title="Lihat detail pesanan">
+                      <img src="../img/icon-mata-abu.svg" alt="Detail" width="16" height="16">
+                    </a>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>
+                  <div class="teks-mono">#GW-202599</div>
+                  <div class="teks-sub">08.05 WIB</div>
+                </td>
+                <td>
+                  <div class="teks-tebal">Clara Wijaya</div>
+                  <div class="teks-sub">Jl. Bandung No. 21</div>
+                </td>
+                <td>
+                  <div class="baris-inline">
+                    <span class="teks-tebal">Setrika Kiloan</span>
+                    <span class="badge-biru-muda">Express 6 Jam</span>
+                  </div>
+                  <div class="teks-sub">Catatan: Hanger kemeja kerja</div>
+                </td>
+                <td>
+                  <div class="teks-mono">6 kg &bull; Rp 54.000</div>
+                  <span class="badge-hijau">Lunas QRIS</span>
+                </td>
+                <td class="rata-kanan">
+                  <div class="aksi-baris">
+                    <select class="select-status" aria-label="Status pesanan GW-202599">
+                      <option>Menunggu Pickup</option>
+                      <option>Sedang Dicuci</option>
+                      <option>Setrika &amp; Lipat</option>
+                      <option>Siap Antar</option>
+                      <option selected>Selesai</option>
+                    </select>
+                    <a href="../status.html" class="tombol-ikon-kecil" title="Lihat detail pesanan">
+                      <img src="../img/icon-mata-abu.svg" alt="Detail" width="16" height="16">
+                    </a>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

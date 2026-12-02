@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cek Status Cucian — Go Wash.id</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="wadah navbar-isi">
+      <a href="beranda-customer.html" class="logo-grup">
+        <div class="logo-kotak">
+          <img src="img/logo.png" alt="Logo Go Wash.id" width="26" height="26">
+        </div>
+        <span class="logo-teks">Go Wash.id</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="beranda-customer.html" class="nav-link">Beranda</a>
+        <a href="beranda-customer.html#harga" class="nav-link">Harga</a>
+        <a href="pesan.html" class="nav-link">Reservasi</a>
+        <a href="status.html" class="nav-link aktif">Cek Status</a>
+        <a href="pilih-outlet.html" class="nav-link">Outlet</a>
+      </nav>
+
+      <a href="index.html" class="tombol tombol-sekunder">
+        <span>Nadia Pratama • Keluar</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="halaman-admin">
+    <div class="wadah">
+      <div class="header-bagian-baris">
+        <div class="header-bagian-teks">
+          <h1 class="judul-bagian">Cek Status Cucian &amp; Operasi Outlet</h1>
+          <p class="subjudul-bagian">
+            Pantau progres cucian aktif Anda secara real-time beserta riwayat pesanan sebelumnya.
+          </p>
+        </div>
+
+        <div class="tablist">
+          <a href="status.html" class="tab-item aktif">
+            <img src="img/icon-cari-putih.svg" alt="" width="16" height="16">
+            <span>Cek Status Pelanggan</span>
+          </a>
+          <a href="admin/dashboard.html" class="tab-item">
+            <img src="img/icon-admin-abu.svg" alt="" width="16" height="16">
+            <span>Panel Admin &amp; Operasi</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="portal-grid">
+        <div class="card-lacak">
+          <div class="lacak-header">
+            <div class="lacak-id-grup">
+              <span class="kode-pesanan badge-kode">#GW-202604</span>
+              <span class="nama-pelanggan">Nadia Pratama</span>
+            </div>
+            <span class="badge-kecil badge-biru-muda">Paket Quick • Estimasi 3 Jam</span>
+          </div>
+
+          <div class="progres-grid">
+            <div class="progres-kotak progres-selesai">
+              <img src="img/icon-cek-hijau.svg" alt="" width="20" height="20">
+              <div class="progres-judul">Dijemput Kurir</div>
+              <div class="progres-waktu">10:15 WIB</div>
+            </div>
+            <div class="progres-kotak progres-aktif">
+              <img src="img/icon-mesin-putih.svg" alt="" width="20" height="20">
+              <div class="progres-judul">Sedang Dicuci</div>
+              <div class="progres-waktu">Aktif • 42 mnt</div>
+            </div>
+            <div class="progres-kotak progres-menunggu">
+              <img src="img/icon-setrika-abu.svg" alt="" width="20" height="20">
+              <div class="progres-judul">Setrika &amp; Lipat</div>
+              <div class="progres-waktu">Berikutnya</div>
+            </div>
+            <div class="progres-kotak progres-menunggu">
+              <img src="img/icon-truk-abu.svg" alt="" width="20" height="20">
+              <div class="progres-judul">Diantar Rapi</div>
+              <div class="progres-waktu">Est. 13:15 WIB</div>
+            </div>
+          </div>
+
+          <div class="lacak-footer">
+            <span>Outlet: Go Wash Kemang Timur</span>
+            <span>Kurir: Rizky A. • Notifikasi WhatsApp aktif</span>
+          </div>
+        </div>
+
+        <div class="card-riwayat">
+          <div class="label-baris">
+            <h3>Riwayat Pesanan</h3>
+            <a href="pesan.html" class="link-biru">+ Pesan Baru</a>
+          </div>
+          <div class="daftar-riwayat">
+            <div class="item-riwayat">
+              <div>
+                <div class="kode-pesanan">#GW-202603</div>
+                <div class="harga-catatan">Cuci Kering Gosok · 4 kg</div>
+              </div>
+              <div class="item-riwayat-kanan">
+                <span class="nominal-riwayat">Rp 48.000</span>
+                <span class="badge-kecil badge-hijau">Selesai Diantar</span>
+              </div>
+            </div>
+
+            <div class="item-riwayat">
+              <div>
+                <div class="kode-pesanan">#GW-202602</div>
+                <div class="harga-catatan">Cuci Kering Lipat · 5 kg</div>
+              </div>
+              <div class="item-riwayat-kanan">
+                <span class="nominal-riwayat">Rp 50.000</span>
+                <span class="badge-kecil badge-hijau">Selesai Diantar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wadah footer-isi">
+      <div class="footer-brand">
+        <div class="logo-kotak-kecil">
+          <img src="img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+        </div>
+        <div>
+          <div class="footer-nama">Go Wash.id</div>
+          <div class="footer-tagline">Jemput cucian dalam 30 menit, selesai dalam 3 jam.</div>
+        </div>
+      </div>
+      <div class="footer-hakcipta">&copy; 2026 Go Wash.id. Seluruh hak cipta dilindungi.</div>
+    </div>
+  </footer>
+</body>
+</html>
