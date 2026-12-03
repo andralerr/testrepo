@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan Laundry: Alamat &amp; Jadwal — Go Wash.id</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="wadah navbar-isi">
+      <a href="beranda-customer.html" class="logo-grup">
+        <div class="logo-kotak">
+          <img src="img/logo.png" alt="Logo Go Wash.id" width="26" height="26">
+        </div>
+        <span class="logo-teks">Go Wash.id</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="beranda-customer.html" class="nav-link">Beranda</a>
+        <a href="beranda-customer.html#harga" class="nav-link">Harga</a>
+        <a href="pesan.html" class="nav-link aktif">Pemesanan</a>
+        <a href="status.html" class="nav-link">Cek Status</a>
+        <a href="pilih-outlet.html" class="nav-link">Outlet</a>
+      </nav>
+
+      <a href="index.html" class="tombol tombol-sekunder">
+        <span>Nadia Pratama &bull; Keluar</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="halaman-reservasi">
+    <div class="wadah-reservasi">
+      <div class="card-form-besar">
+        <div class="form-header">
+          <div>
+            <h1>Pesan Jemput Cucian</h1>
+            <p>Lengkapi alamat penjemputan, jadwal kedatangan kurir, dan metode pembayaran.</p>
+          </div>
+          <div class="badge-biru">
+            <img src="img/icon-waktu-biru.svg" alt="" width="16" height="16">
+            <span>Estimasi Jemput 30 Menit</span>
+          </div>
+        </div>
+
+        <div class="stepper">
+          <a href="pesan.html" class="step-tab selesai">
+            <span class="step-bulat">
+              <img src="img/icon-centang-hijau.svg" alt="Selesai" width="14" height="14">
+            </span>
+            <span>Pilih Layanan</span>
+          </a>
+          <a href="pesan-alamat.html" class="step-tab aktif">
+            <span class="step-bulat">2</span>
+            <span>Alamat &amp; Jadwal</span>
+          </a>
+          <a href="pesan-bayar.html" class="step-tab">
+            <span class="step-bulat">3</span>
+            <span>Pembayaran</span>
+          </a>
+        </div>
+
+        <div class="form-layout-step2">
+          <form action="pesan-bayar.html" method="get" class="form-kolom-kiri" id="form-pesan-step2">
+            <div class="baris-2-kolom">
+              <div class="grup-input">
+                <label for="nama-pemesan" class="label-kecil">Nama Lengkap Pemesan</label>
+                <input id="nama-pemesan" type="text" class="input-field" placeholder="Masukkan nama lengkap">
+              </div>
+
+              <div class="grup-input">
+                <label for="wa-pemesan" class="label-kecil">Nomor WhatsApp Aktif</label>
+                <input id="wa-pemesan" type="tel" class="input-field" placeholder="0812-xxxx-xxxx">
+              </div>
+            </div>
+
+            <div class="grup-input">
+              <label for="alamat-jemput" class="label-kecil">Alamat Lengkap Penjemputan</label>
+              <textarea id="alamat-jemput" class="textarea-field" placeholder="Nama jalan, nomor rumah, atau nomor kamar kos"></textarea>
+            </div>
+
+            <div class="baris-2-kolom">
+              <div class="grup-input">
+                <label for="tanggal-pickup" class="label-kecil">Tanggal Penjemputan</label>
+                <select id="tanggal-pickup" class="select-field">
+                  <option>Hari Ini</option>
+                  <option>Besok</option>
+                  <option>Lusa</option>
+                </select>
+              </div>
+
+              <div class="grup-input">
+                <label for="jam-pickup" class="label-kecil">Jam Penjemputan</label>
+                <select id="jam-pickup" class="select-field">
+                  <option>10.00 - 11.00 WIB &bull; Jemput 30 Menit</option>
+                  <option>13.00 - 14.00 WIB &bull; Jemput 30 Menit</option>
+                  <option>16.00 - 17.00 WIB &bull; Jemput 30 Menit</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grup-input">
+              <label for="metode-pembayaran" class="label-kecil">Metode Pembayaran</label>
+              <select id="metode-pembayaran" class="select-field">
+                <option>QRIS Nontunai (Uang Muka 20%)</option>
+                <option>Transfer Bank (Uang Muka 20%)</option>
+                <option>Tunai saat Penjemputan</option>
+              </select>
+            </div>
+
+            <div class="form-nav-bawah">
+              <a href="pesan.html" class="tombol tombol-sekunder">
+                <img src="img/icon-panah-kiri-abu.svg" alt="" width="16" height="16">
+                <span>Kembali</span>
+              </a>
+
+              <button type="submit" class="tombol tombol-utama tombol-sedang">
+                <span>Lanjut ke Pembayaran</span>
+                <img src="img/icon-panah-kanan-putih.svg" alt="" width="16" height="16">
+              </button>
+            </div>
+          </form>
+
+          <aside class="kotak-ringkasan" id="ringkasan-step-2">
+            <h3>Ringkasan Pesanan</h3>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wadah footer-isi">
+      <div class="footer-brand">
+        <div class="logo-kotak-kecil">
+          <img src="img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+        </div>
+        <div>
+          <div class="footer-nama">Go Wash.id</div>
+          <div class="footer-tagline">Jemput cucian dalam 30 menit, selesai dalam 3 jam.</div>
+        </div>
+      </div>
+      <div class="footer-hakcipta">&copy; 2026 Go Wash.id. Seluruh hak cipta dilindungi.</div>
+    </div>
+  </footer>
+
+  <script src="data-sinkron.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

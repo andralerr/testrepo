@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Layanan &amp; Tarif — Go Wash.id Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="sidebar-atas">
+        <div class="sidebar-brand">
+          <div class="sidebar-logo-kiri">
+            <div class="logo-kotak logo-kotak-kecil">
+              <img src="../img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+            </div>
+            <span class="sidebar-brand-nama">Go Wash.id</span>
+          </div>
+          <span class="badge-portal-admin">Panel Admin</span>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Menu Admin">
+          <a href="dashboard.html" class="menu-item">
+            <img src="../img/icon-dashboard-abu.svg" alt="" width="18" height="18">
+            <span>Ringkasan</span>
+          </a>
+          <a href="kelola-pesanan.html" class="menu-item">
+            <img src="../img/icon-pesanan-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Pesanan</span>
+          </a>
+          <a href="kelola-mesin.html" class="menu-item">
+            <img src="../img/icon-mesin-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Mesin</span>
+          </a>
+          <a href="alokasi-mesin.html" class="menu-item">
+            <img src="../img/icon-alokasi-abu.svg" alt="" width="18" height="18">
+            <span>Alokasi Mesin</span>
+          </a>
+          <a href="kelola-layanan.html" class="menu-item aktif">
+            <img src="../img/icon-tag-biru.svg" alt="" width="18" height="18">
+            <span>Kelola Layanan</span>
+          </a>
+          <a href="pelanggan-kurir.html" class="menu-item">
+            <img src="../img/icon-kurir-abu.svg" alt="" width="18" height="18">
+            <span>Pelanggan &amp; Kurir</span>
+          </a>
+          <a href="laporan-keuangan.html" class="menu-item">
+            <img src="../img/icon-grafik-abu.svg" alt="" width="18" height="18">
+            <span>Laporan Keuangan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bawah">
+        <div class="kotak-outlet-sidebar">
+          <div class="outlet-sidebar-judul">
+            <img src="../img/icon-toko-biru.svg" alt="" width="15" height="15">
+            <span>Cabang Malang - Merjosari</span>
+          </div>
+          <p class="outlet-sidebar-jam">Buka 07.00–20.00 WIB</p>
+        </div>
+        <a href="../index.html" class="tombol-keluar">
+          <img src="../img/icon-keluar-merah.svg" alt="" width="15" height="15">
+          <span>Keluar</span>
+        </a>
+      </div>
+    </aside>
+
+    <main class="admin-konten">
+      <header class="admin-header">
+        <div>
+          <h1>Kelola Layanan &amp; Daftar Tarif</h1>
+          <p>Atur tarif dan ketersediaan layanan. Perubahan langsung diterapkan ke katalog pelanggan.</p>
+        </div>
+
+        <a href="edit-tarif.html" class="tombol-admin-biru">
+          <img src="../img/icon-edit-biru.svg" alt="" width="15" height="15" style="filter: brightness(0) invert(1);">
+          <span>Ubah Tarif Layanan</span>
+        </a>
+      </header>
+
+      <div class="baris-filter-layanan">
+        <div class="filter-pills" id="filter-kategori-layanan" aria-label="Saring kategori layanan"></div>
+
+        <div class="status-outlet-pill">
+          <span>Status Cabang Buka</span>
+          <label class="saklar saklar-hijau" aria-label="Status Cabang Buka">
+            <input type="checkbox" checked>
+            <span class="saklar-track"></span>
+          </label>
+        </div>
+      </div>
+
+      <section class="panel-putih-tabel">
+        <div class="tabel-scroll">
+          <table class="tabel-admin">
+            <thead>
+              <tr>
+                <th>Nama Paket Layanan</th>
+                <th>Reguler (3 Hari)</th>
+                <th>1 Hari (24 Jam)</th>
+                <th>Cepat (6 Jam)</th>
+                <th class="kolom-biru">Kilat (3 Jam)</th>
+                <th class="rata-kanan">Status &amp; Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-kelola-layanan"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="../data-sinkron.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

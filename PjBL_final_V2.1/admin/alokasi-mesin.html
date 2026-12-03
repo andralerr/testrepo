@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alokasi Mesin — Go Wash.id Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="sidebar-atas">
+        <div class="sidebar-brand">
+          <div class="sidebar-logo-kiri">
+            <div class="logo-kotak logo-kotak-kecil">
+              <img src="../img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+            </div>
+            <span class="sidebar-brand-nama">Go Wash.id</span>
+          </div>
+          <span class="badge-portal-admin">Panel Admin</span>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Menu Admin">
+          <a href="dashboard.html" class="menu-item">
+            <img src="../img/icon-dashboard-abu.svg" alt="" width="18" height="18">
+            <span>Ringkasan</span>
+          </a>
+          <a href="kelola-pesanan.html" class="menu-item">
+            <img src="../img/icon-pesanan-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Pesanan</span>
+          </a>
+          <a href="kelola-mesin.html" class="menu-item">
+            <img src="../img/icon-mesin-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Mesin</span>
+          </a>
+          <a href="alokasi-mesin.html" class="menu-item aktif">
+            <img src="../img/icon-alokasi-biru.svg" alt="" width="18" height="18">
+            <span>Alokasi Mesin</span>
+          </a>
+          <a href="kelola-layanan.html" class="menu-item">
+            <img src="../img/icon-tag-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Layanan</span>
+          </a>
+          <a href="pelanggan-kurir.html" class="menu-item">
+            <img src="../img/icon-kurir-abu.svg" alt="" width="18" height="18">
+            <span>Pelanggan &amp; Kurir</span>
+          </a>
+          <a href="laporan-keuangan.html" class="menu-item">
+            <img src="../img/icon-grafik-abu.svg" alt="" width="18" height="18">
+            <span>Laporan Keuangan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bawah">
+        <div class="kotak-outlet-sidebar">
+          <div class="outlet-sidebar-judul">
+            <img src="../img/icon-toko-biru.svg" alt="" width="15" height="15">
+            <span>Cabang Malang - Merjosari</span>
+          </div>
+          <p class="outlet-sidebar-jam">Buka 07.00–20.00 WIB</p>
+        </div>
+        <a href="../index.html" class="tombol-keluar">
+          <img src="../img/icon-keluar-merah.svg" alt="" width="15" height="15">
+          <span>Keluar</span>
+        </a>
+      </div>
+    </aside>
+
+    <main class="admin-konten">
+      <header class="admin-header">
+        <div>
+          <h1>Alokasi Mesin ke Pesanan</h1>
+          <p>Hubungkan pesanan yang menunggu antrean ke mesin kosong yang sudah disterilisasi (1 mesin 1 pelanggan).</p>
+        </div>
+
+        <a href="kelola-mesin.html" class="tombol-admin-putih">
+          <span>Lihat Semua Mesin</span>
+        </a>
+      </header>
+
+      <div class="alokasi-layout">
+        <section class="panel-putih">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-judul">Formulir Alokasi Siklus Cuci</h2>
+              <p class="teks-sub">Saat siklus dimulai, status pesanan pelanggan otomatis berubah menjadi &ldquo;Sedang Dicuci&rdquo;.</p>
+            </div>
+            <span class="badge-biru-muda">1 Mesin 1 Pelanggan</span>
+          </div>
+
+          <form id="form-alokasi-mesin" class="form-modal">
+            <div class="grup-input">
+              <label for="pilih-mesin-steril" class="label-kecil">Pilih Unit Mesin Kosong &amp; Steril</label>
+              <select id="pilih-mesin-steril" class="select-field" required></select>
+            </div>
+
+            <div class="grup-input">
+              <label for="pilih-pesanan-antrean" class="label-kecil">Pilih Pesanan dalam Antrean</label>
+              <select id="pilih-pesanan-antrean" class="select-field" required></select>
+            </div>
+
+            <div class="ringkasan-alokasi">
+              <div class="alokasi-baris">
+                <span class="teks-sub">Standar Kebersihan</span>
+                <span class="teks-hijau-kecil">Tabung Disterilisasi Sebelum Cuci</span>
+              </div>
+              <div class="alokasi-garis"></div>
+              <div class="alokasi-baris">
+                <span class="teks-sub">Estimasi Durasi Siklus</span>
+                <span class="teks-mono">45 menit</span>
+              </div>
+              <div class="alokasi-garis"></div>
+              <div class="alokasi-baris">
+                <span class="teks-sub">Pembaruan Status Otomatis</span>
+                <span class="badge-biru-muda">Sedang Dicuci</span>
+              </div>
+            </div>
+
+            <div class="tombol-baris-2">
+              <a href="kelola-mesin.html" class="tombol tombol-sekunder">Kembali</a>
+              <button type="submit" class="tombol tombol-utama">
+                <img src="../img/icon-play-putih.svg" alt="" width="15" height="15">
+                <span>Mulai Siklus Cuci</span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel-putih">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-judul">Unit Mesin Siap Pakai</h2>
+              <p class="teks-sub">Daftar mesin kosong yang tersedia untuk alokasi saat ini.</p>
+            </div>
+          </div>
+
+          <div class="daftar-mesin-siap" id="daftar-mesin-siap"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="../data-sinkron.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tambah Kurir Baru — Go Wash.id Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="halaman-modal">
+  <div class="modal-card">
+    <a href="pelanggan-kurir.html" class="tombol-tutup" aria-label="Tutup jendela tambah kurir">
+      <img src="../img/icon-tutup-abu.svg" alt="Tutup" width="16" height="16">
+    </a>
+
+    <div class="modal-header-kiri">
+      <h1>Tambah Kurir Baru</h1>
+      <p>Tambahkan kurir penjemputan dan pengantaran ke armada cabang aktif.</p>
+    </div>
+
+    <form id="form-tambah-kurir" class="form-modal">
+      <div class="grup-input">
+        <label for="nama-kurir" class="label-kecil">Nama Lengkap Kurir</label>
+        <input id="nama-kurir" type="text" class="input-field" placeholder="Contoh: Bagas Saputra" required>
+      </div>
+
+      <div class="grup-input">
+        <label for="wa-kurir" class="label-kecil">Nomor WhatsApp Kurir</label>
+        <input id="wa-kurir" type="tel" class="input-field input-mono" placeholder="0812-xxxx-xxxx" required>
+      </div>
+
+      <div class="grup-input">
+        <span class="label-kecil">Jenis Kendaraan</span>
+        <div class="pilihan-segmen">
+          <input type="radio" id="kendaraan-motor" name="jenis-kendaraan" checked>
+          <label for="kendaraan-motor">Motor Boks</label>
+          <input type="radio" id="kendaraan-van" name="jenis-kendaraan">
+          <label for="kendaraan-van">Mobil Boks</label>
+        </div>
+      </div>
+
+      <div class="grup-input">
+        <label for="plat-nomor" class="label-kecil">Nomor Plat Kendaraan</label>
+        <input id="plat-nomor" type="text" class="input-field input-mono" placeholder="N 1234 AB" required>
+      </div>
+
+      <button type="submit" class="tombol tombol-utama tombol-penuh">
+        <img src="../img/icon-motor-putih.svg" alt="" width="16" height="16">
+        <span>Simpan</span>
+      </button>
+    </form>
+  </div>
+
+  <script src="../data-sinkron.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

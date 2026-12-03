@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan Laundry: Pilih Layanan — Go Wash.id</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="wadah navbar-isi">
+      <a href="beranda-customer.html" class="logo-grup">
+        <div class="logo-kotak">
+          <img src="img/logo.png" alt="Logo Go Wash.id" width="26" height="26">
+        </div>
+        <span class="logo-teks">Go Wash.id</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="beranda-customer.html" class="nav-link">Beranda</a>
+        <a href="beranda-customer.html#harga" class="nav-link">Harga</a>
+        <a href="pesan.html" class="nav-link aktif">Pemesanan</a>
+        <a href="status.html" class="nav-link">Cek Status</a>
+        <a href="pilih-outlet.html" class="nav-link">Outlet</a>
+      </nav>
+
+      <a href="index.html" class="tombol tombol-sekunder">
+        <span>Nadia Pratama &bull; Keluar</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="halaman-reservasi">
+    <div class="wadah">
+      <div class="card-form-besar">
+        <div class="form-header">
+          <div>
+            <h1>Pesan Jemput Cucian</h1>
+            <p>Pilih layanan, isi estimasi berat, dan catat rincian pakaian Anda.</p>
+          </div>
+          <div class="badge-biru">
+            <img src="img/icon-waktu-biru.svg" alt="" width="16" height="16">
+            <span>Estimasi Jemput 30 Menit</span>
+          </div>
+        </div>
+
+        <div class="stepper">
+          <a href="pesan.html" class="step-tab aktif">
+            <span class="step-bulat">1</span>
+            <span>Pilih Layanan</span>
+          </a>
+          <a href="pesan-alamat.html" class="step-tab">
+            <span class="step-bulat">2</span>
+            <span>Alamat &amp; Jadwal</span>
+          </a>
+          <a href="pesan-bayar.html" class="step-tab">
+            <span class="step-bulat">3</span>
+            <span>Pembayaran</span>
+          </a>
+        </div>
+
+        <div class="form-layout">
+          <form action="pesan-alamat.html" method="get" class="form-kolom-kiri" id="form-pesan-step1">
+            <div class="grup-input">
+              <label for="outlet-pesan" class="label-form">Pilih Outlet Terdekat</label>
+              <select id="outlet-pesan" class="select-field select-field-outlet">
+                <option>Go Wash Malang - Merjosari</option>
+                <option>Go Wash Surabaya - Kota Satelit</option>
+                <option>Go Wash Jakarta - Jakarta Pusat</option>
+              </select>
+            </div>
+
+            <div class="grup-input" id="wadah-keranjang-beranda">
+              <div class="label-baris">
+                <span class="label-form">Daftar Layanan Dipilih</span>
+                <a href="beranda-customer.html#harga" class="link-biru">+ Tambah dari Katalog</a>
+              </div>
+            </div>
+
+            <div class="grup-input">
+              <label for="estimasi-berat" class="label-form">Estimasi Berat (kg)</label>
+              <input id="estimasi-berat" type="number" step="0.5" min="0" class="input-field" value="4.0" placeholder="Contoh: 4.0">
+            </div>
+
+            <div class="grup-input">
+              <div class="label-baris">
+                <span class="label-form">Rincian Jenis Pakaian</span>
+                <span class="badge-kecil badge-biru-muda" id="badge-total-pakaian">Total: 8 pcs</span>
+              </div>
+              <div class="kotak-pakaian">
+                <div class="daftar-baris-pakaian" id="daftar-baris-pakaian"></div>
+                <button type="button" id="btn-tambah-pakaian" class="tombol-tambah-baris">
+                  <span>+ Tambah Jenis Pakaian</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="grup-input">
+              <span class="label-form">Opsi Khusus</span>
+              <div class="opsi-khusus-grid">
+                <label class="opsi-kotak">
+                  <input type="checkbox" class="checkbox-biru" checked>
+                  <span>Pewangi Pilihan</span>
+                </label>
+                <label class="opsi-kotak">
+                  <input type="checkbox" class="checkbox-biru">
+                  <span>Pakaian Bayi</span>
+                </label>
+                <label class="opsi-kotak">
+                  <input type="checkbox" class="checkbox-biru" checked>
+                  <span>Pisahkan Warna</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-aksi-kanan">
+              <button type="submit" class="tombol tombol-utama tombol-sedang">
+                <span>Lanjut ke Alamat</span>
+                <img src="img/icon-panah-kanan-putih.svg" alt="" width="18" height="18">
+              </button>
+            </div>
+          </form>
+
+          <aside class="sidebar-kanan">
+            <div class="kotak-ringkasan" id="ringkasan-step-1">
+              <h3>Ringkasan Pesanan</h3>
+            </div>
+
+            <div class="card-preview-akun">
+              <div class="preview-akun-atas">
+                <span class="badge-kecil badge-biru-muda">Pelanggan Terdaftar</span>
+                <img src="img/icon-gembok-abu.svg" alt="" width="18" height="18">
+              </div>
+              <div>
+                <h4>Outlet Aktif</h4>
+                <p>Alamat tersimpan dan notifikasi status otomatis dikirim ke WhatsApp.</p>
+              </div>
+              <a href="pilih-outlet.html" class="tombol tombol-biru-muda tombol-penuh">Pilih Outlet Lain</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wadah footer-isi">
+      <div class="footer-brand">
+        <div class="logo-kotak-kecil">
+          <img src="img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+        </div>
+        <div>
+          <div class="footer-nama">Go Wash.id</div>
+          <div class="footer-tagline">Jemput cucian dalam 30 menit, selesai dalam 3 jam.</div>
+        </div>
+      </div>
+      <div class="footer-hakcipta">&copy; 2026 Go Wash.id. Seluruh hak cipta dilindungi.</div>
+    </div>
+  </footer>
+
+  <script src="data-sinkron.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

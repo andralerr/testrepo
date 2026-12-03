@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Akun Baru — Go Wash.id</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="halaman-masuk-pelanggan">
+  <div class="modal-card modal-card-daftar">
+    <a href="index.html" class="tombol-tutup" aria-label="Tutup halaman pendaftaran">
+      <img src="img/icon-tutup-abu.svg" alt="Tutup" width="16" height="16">
+    </a>
+
+    <div class="modal-header-tengah">
+      <div class="logo-grup">
+        <div class="logo-kotak">
+          <img src="img/logo.png" alt="Logo Go Wash.id" width="26" height="26">
+        </div>
+        <span class="logo-teks">Go Wash.id</span>
+      </div>
+      <span class="badge-peran-pelanggan">Pendaftaran Pelanggan</span>
+      <h1>Daftar Akun Baru</h1>
+      <p>Daftar untuk pesan lebih cepat dan pantau status cucian lewat WhatsApp.</p>
+    </div>
+
+    <form action="beranda-customer.html" method="get" class="form-modal">
+      <div class="grup-input">
+        <label for="nama" class="label-kecil">Nama Lengkap</label>
+        <input id="nama" type="text" class="input-field" placeholder="Masukkan nama lengkap Anda">
+      </div>
+
+      <div class="grup-input">
+        <div class="label-baris">
+          <label for="wa" class="label-kecil">Nomor WhatsApp Aktif</label>
+          <span class="teks-muted">Untuk informasi kurir</span>
+        </div>
+        <input id="wa" type="tel" class="input-field" placeholder="0812-xxxx-xxxx">
+      </div>
+
+      <div class="grup-input">
+        <label for="email" class="label-kecil">Alamat Email</label>
+        <input id="email" type="email" class="input-field" placeholder="nama@email.com">
+      </div>
+
+      <div class="baris-2-kolom">
+        <div class="grup-input">
+          <label for="sandi" class="label-kecil">Kata Sandi</label>
+          <div class="input-sandi-grup">
+            <input id="sandi" type="password" class="input-field" placeholder="Min. 8 karakter">
+            <button type="button" class="ikon-mata" aria-label="Tampilkan sandi">
+              <img src="img/icon-mata-abu.svg" alt="" width="16" height="16">
+            </button>
+          </div>
+        </div>
+
+        <div class="grup-input">
+          <label for="konfirmasi" class="label-kecil">Konfirmasi Sandi</label>
+          <div class="input-sandi-grup">
+            <input id="konfirmasi" type="password" class="input-field" placeholder="Ulangi sandi">
+            <button type="button" class="ikon-mata" aria-label="Tampilkan konfirmasi sandi">
+              <img src="img/icon-mata-abu.svg" alt="" width="16" height="16">
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <label class="label-syarat">
+        <input type="checkbox" class="checkbox-biru" checked>
+        <span>Saya menyetujui Syarat &amp; Ketentuan serta Kebijakan Privasi Go Wash.id.</span>
+      </label>
+
+      <button type="submit" class="tombol tombol-utama tombol-penuh">Daftar Sekarang</button>
+    </form>
+
+    <div class="pembatas-teks">
+      <span class="garis-tipis"></span>
+      <span>atau</span>
+      <span class="garis-tipis"></span>
+    </div>
+
+    <a href="beranda-customer.html" class="tombol tombol-google">
+      <img src="img/icon-google.svg" alt="Google" width="20" height="20">
+      <span>Daftar dengan Google</span>
+    </a>
+
+    <div class="modal-bawah">
+      <span>Sudah punya akun?</span>
+      <a href="login.html">Masuk di sini</a>
+    </div>
+  </div>
+
+  <script src="data-sinkron.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

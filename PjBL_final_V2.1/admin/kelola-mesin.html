@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Mesin — Go Wash.id Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="sidebar-atas">
+        <div class="sidebar-brand">
+          <div class="sidebar-logo-kiri">
+            <div class="logo-kotak logo-kotak-kecil">
+              <img src="../img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+            </div>
+            <span class="sidebar-brand-nama">Go Wash.id</span>
+          </div>
+          <span class="badge-portal-admin">Panel Admin</span>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Menu Admin">
+          <a href="dashboard.html" class="menu-item">
+            <img src="../img/icon-dashboard-abu.svg" alt="" width="18" height="18">
+            <span>Ringkasan</span>
+          </a>
+          <a href="kelola-pesanan.html" class="menu-item">
+            <img src="../img/icon-pesanan-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Pesanan</span>
+          </a>
+          <a href="kelola-mesin.html" class="menu-item aktif">
+            <img src="../img/icon-mesin-biru.svg" alt="" width="18" height="18">
+            <span>Kelola Mesin</span>
+          </a>
+          <a href="alokasi-mesin.html" class="menu-item">
+            <img src="../img/icon-alokasi-abu.svg" alt="" width="18" height="18">
+            <span>Alokasi Mesin</span>
+          </a>
+          <a href="kelola-layanan.html" class="menu-item">
+            <img src="../img/icon-tag-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Layanan</span>
+          </a>
+          <a href="pelanggan-kurir.html" class="menu-item">
+            <img src="../img/icon-kurir-abu.svg" alt="" width="18" height="18">
+            <span>Pelanggan &amp; Kurir</span>
+          </a>
+          <a href="laporan-keuangan.html" class="menu-item">
+            <img src="../img/icon-grafik-abu.svg" alt="" width="18" height="18">
+            <span>Laporan Keuangan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bawah">
+        <div class="kotak-outlet-sidebar">
+          <div class="outlet-sidebar-judul">
+            <img src="../img/icon-toko-biru.svg" alt="" width="15" height="15">
+            <span>Cabang Malang - Merjosari</span>
+          </div>
+          <p class="outlet-sidebar-jam">Buka 07.00–20.00 WIB</p>
+        </div>
+        <a href="../index.html" class="tombol-keluar">
+          <img src="../img/icon-keluar-merah.svg" alt="" width="15" height="15">
+          <span>Keluar</span>
+        </a>
+      </div>
+    </aside>
+
+    <main class="admin-konten">
+      <header class="admin-header">
+        <div>
+          <h1>Kelola Mesin Cuci &amp; Pengering</h1>
+          <p>Pantau siklus cuci dan pastikan setiap tabung steril dengan standar 1 mesin 1 pelanggan.</p>
+        </div>
+
+        <a href="tambah-mesin.html" class="tombol-admin-biru">
+          <img src="../img/icon-tambah-putih.svg" alt="" width="15" height="15">
+          <span>Tambah Unit Mesin</span>
+        </a>
+      </header>
+
+      <section class="kpi-grid-3" aria-label="Statistik mesin">
+        <div class="kpi-card kpi-card-bulat">
+          <div class="kpi-baris">
+            <div class="kolom-kecil">
+              <span class="kpi-label">Total Unit Mesin</span>
+              <span class="kpi-angka" id="stat-mesin-total">6 Unit</span>
+            </div>
+            <div class="ikon-kpi-box ikon-kpi-abu">
+              <img src="../img/icon-mesin-gelap.svg" alt="" width="20" height="20">
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-card kpi-card-bulat">
+          <div class="kpi-baris">
+            <div class="kolom-kecil">
+              <span class="kpi-label">Sedang Beroperasi</span>
+              <span class="kpi-angka kpi-angka-biru" id="stat-mesin-aktif">4 Mesin</span>
+            </div>
+            <div class="ikon-kpi-box ikon-kpi-biru">
+              <img src="../img/icon-putar-biru.svg" alt="" width="20" height="20">
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-card kpi-card-bulat">
+          <div class="kpi-baris">
+            <div class="kolom-kecil">
+              <span class="kpi-label">Kosong &amp; Steril (Siap)</span>
+              <span class="kpi-angka kpi-angka-hijau" id="stat-mesin-siap">2 Mesin</span>
+            </div>
+            <div class="ikon-kpi-box ikon-kpi-hijau">
+              <img src="../img/icon-selesai-hijau.svg" alt="" width="20" height="20">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mesin-detail-grid" id="grid-kelola-mesin" aria-label="Daftar unit mesin cuci"></section>
+    </main>
+  </div>
+
+  <script src="../data-sinkron.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

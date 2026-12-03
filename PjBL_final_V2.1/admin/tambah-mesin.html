@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tambah Unit Mesin — Go Wash.id Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="halaman-modal">
+  <div class="modal-card">
+    <a href="kelola-mesin.html" class="tombol-tutup" aria-label="Tutup jendela tambah mesin">
+      <img src="../img/icon-tutup-abu.svg" alt="Tutup" width="16" height="16">
+    </a>
+
+    <div class="modal-header-kiri">
+      <h1>Tambah Unit Mesin</h1>
+      <p>Daftarkan unit mesin cuci atau pengering baru ke cabang aktif.</p>
+    </div>
+
+    <form id="form-tambah-mesin" class="form-modal">
+      <div class="grup-input">
+        <label for="kode-mesin" class="label-kecil">Nomor / Kode Mesin</label>
+        <input id="kode-mesin" type="text" class="input-field" placeholder="Contoh: Mesin Cuci #07" required>
+      </div>
+
+      <div class="grup-input">
+        <span class="label-kecil">Jenis Unit</span>
+        <div class="pilihan-segmen">
+          <input type="radio" id="jenis-cuci" name="jenis-unit" checked>
+          <label for="jenis-cuci">Mesin Cuci</label>
+          <input type="radio" id="jenis-kering" name="jenis-unit">
+          <label for="jenis-kering">Mesin Pengering</label>
+        </div>
+      </div>
+
+      <div class="grup-input">
+        <label for="kapasitas" class="label-kecil">Kapasitas Maksimal (kg)</label>
+        <select id="kapasitas" class="select-field">
+          <option selected>15 kg</option>
+          <option>12 kg</option>
+          <option>10 kg</option>
+        </select>
+      </div>
+
+      <div class="grup-input">
+        <label for="status-awal" class="label-kecil">Status Awal</label>
+        <select id="status-awal" class="select-field">
+          <option selected>Kosong &amp; Steril</option>
+          <option>Perawatan</option>
+        </select>
+      </div>
+
+      <button type="submit" class="tombol tombol-utama tombol-penuh">
+        <img src="../img/icon-simpan-putih.svg" alt="" width="16" height="16">
+        <span>Simpan</span>
+      </button>
+    </form>
+  </div>
+
+  <script src="../data-sinkron.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

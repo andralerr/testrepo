@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan Laundry: Pembayaran QRIS — Go Wash.id</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="wadah navbar-isi">
+      <a href="beranda-customer.html" class="logo-grup">
+        <div class="logo-kotak">
+          <img src="img/logo.png" alt="Logo Go Wash.id" width="26" height="26">
+        </div>
+        <span class="logo-teks">Go Wash.id</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="beranda-customer.html" class="nav-link">Beranda</a>
+        <a href="beranda-customer.html#harga" class="nav-link">Harga</a>
+        <a href="pesan.html" class="nav-link aktif">Pemesanan</a>
+        <a href="status.html" class="nav-link">Cek Status</a>
+        <a href="pilih-outlet.html" class="nav-link">Outlet</a>
+      </nav>
+
+      <a href="index.html" class="tombol tombol-sekunder">
+        <span>Nadia Pratama &bull; Keluar</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="halaman-reservasi">
+    <div class="wadah-reservasi">
+      <div class="card-form-besar">
+        <div class="form-header">
+          <div>
+            <h1>Pesan Jemput Cucian</h1>
+            <p>Periksa ringkasan pesanan dan selesaikan pembayaran nontunai QRIS.</p>
+          </div>
+          <div class="badge-biru">
+            <img src="img/icon-waktu-biru.svg" alt="" width="16" height="16">
+            <span>Estimasi Jemput 30 Menit</span>
+          </div>
+        </div>
+
+        <div class="stepper">
+          <a href="pesan.html" class="step-tab selesai">
+            <span class="step-bulat">
+              <img src="img/icon-centang-hijau.svg" alt="Selesai" width="14" height="14">
+            </span>
+            <span>Pilih Layanan</span>
+          </a>
+          <a href="pesan-alamat.html" class="step-tab selesai">
+            <span class="step-bulat">
+              <img src="img/icon-centang-hijau.svg" alt="Selesai" width="14" height="14">
+            </span>
+            <span>Alamat &amp; Jadwal</span>
+          </a>
+          <a href="pesan-bayar.html" class="step-tab aktif">
+            <span class="step-bulat">3</span>
+            <span>Pembayaran</span>
+          </a>
+        </div>
+
+        <div class="form-layout-step3">
+          <div class="form-kolom-kiri">
+            <div class="kotak-ringkasan">
+              <div class="ringkasan-pesanan-header">
+                <h3>Ringkasan Data Pesanan</h3>
+                <span class="badge-kecil badge-hijau">Siap Dijemput</span>
+              </div>
+
+              <div class="daftar-detail" id="detail-pesanan-final"></div>
+            </div>
+
+            <div class="kotak-info-kuning">
+              <img src="img/icon-info-amber.svg" alt="" width="20" height="20">
+              <span>Berat akhir akan ditimbang ulang di depan Anda oleh kurir. Selisih biaya disesuaikan secara otomatis.</span>
+            </div>
+
+            <label class="label-syarat">
+              <input type="checkbox" class="checkbox-biru" checked>
+              <span>Saya menyetujui syarat layanan dan estimasi penjemputan Go Wash.id.</span>
+            </label>
+
+            <div>
+              <a href="pesan-alamat.html" class="tombol tombol-sekunder">
+                <img src="img/icon-panah-kiri-abu.svg" alt="" width="16" height="16">
+                <span>Kembali</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="card-qris">
+            <div class="qris-header">
+              <div class="qris-judul">
+                <img src="img/icon-qris-utama.svg" alt="" width="18" height="18">
+                <span>Pembayaran QRIS (Uang Muka 20%)</span>
+              </div>
+              <span class="badge-kecil badge-biru-muda">Instan</span>
+            </div>
+
+            <div class="qris-kotak">
+              <img src="img/qris-code.svg" alt="Kode QR Pembayaran Go Wash.id" width="160" height="160">
+            </div>
+
+            <div class="qris-total qris-total-kolom" id="qris-total-box"></div>
+
+            <button type="button" id="btn-konfirmasi-selesai" class="tombol tombol-utama tombol-penuh">Konfirmasi Pembayaran</button>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wadah footer-isi">
+      <div class="footer-brand">
+        <div class="logo-kotak-kecil">
+          <img src="img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+        </div>
+        <div>
+          <div class="footer-nama">Go Wash.id</div>
+          <div class="footer-tagline">Jemput cucian dalam 30 menit, selesai dalam 3 jam.</div>
+        </div>
+      </div>
+      <div class="footer-hakcipta">&copy; 2026 Go Wash.id. Seluruh hak cipta dilindungi.</div>
+    </div>
+  </footer>
+
+  <script src="data-sinkron.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

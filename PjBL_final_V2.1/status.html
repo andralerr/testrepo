@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cek Status Cucian — Go Wash.id</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="wadah navbar-isi">
+      <a href="beranda-customer.html" class="logo-grup">
+        <div class="logo-kotak">
+          <img src="img/logo.png" alt="Logo Go Wash.id" width="26" height="26">
+        </div>
+        <span class="logo-teks">Go Wash.id</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="beranda-customer.html" class="nav-link">Beranda</a>
+        <a href="beranda-customer.html#harga" class="nav-link">Harga</a>
+        <a href="pesan.html" class="nav-link">Pemesanan</a>
+        <a href="status.html" class="nav-link aktif">Cek Status</a>
+        <a href="pilih-outlet.html" class="nav-link">Outlet</a>
+      </nav>
+
+      <a href="index.html" class="tombol tombol-sekunder">
+        <span>Nadia Pratama &bull; Keluar</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="halaman-admin">
+    <div class="wadah">
+      <div class="header-bagian-baris">
+        <div class="header-bagian-teks">
+          <h1 class="judul-bagian">Cek Status Cucian Anda</h1>
+          <p class="subjudul-bagian">
+            Pantau status cucian secara langsung dari penjemputan hingga selesai diantar.
+          </p>
+        </div>
+
+        <a href="pesan.html" class="tombol tombol-nav">
+          <img src="img/icon-tambah-putih.svg" alt="" width="15" height="15">
+          <span>Buat Pesanan Baru</span>
+        </a>
+      </div>
+
+      <div class="portal-grid">
+        <div class="card-lacak" id="kartu-lacak-aktif">
+          <!-- Dirender otomatis dari localStorage agar tersinkron dengan Panel Pengelola -->
+        </div>
+
+        <div class="card-riwayat">
+          <div class="label-baris">
+            <h3>Daftar Pesanan Anda</h3>
+            <a href="pesan.html" class="link-biru">+ Pesan Baru</a>
+          </div>
+          <div class="daftar-riwayat" id="daftar-riwayat-dinamis">
+            <!-- Dirender otomatis dari localStorage -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wadah footer-isi">
+      <div class="footer-brand">
+        <div class="logo-kotak-kecil">
+          <img src="img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+        </div>
+        <div>
+          <div class="footer-nama">Go Wash.id</div>
+          <div class="footer-tagline">Jemput cucian dalam 30 menit, selesai dalam 3 jam.</div>
+        </div>
+      </div>
+      <div class="footer-hakcipta">&copy; 2026 Go Wash.id. Seluruh hak cipta dilindungi.</div>
+    </div>
+  </footer>
+
+  <script src="data-sinkron.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

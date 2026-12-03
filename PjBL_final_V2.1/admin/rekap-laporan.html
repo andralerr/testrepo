@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unduh Laporan QRIS — Go Wash.id Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="halaman-modal">
+  <div class="modal-card">
+    <a href="laporan-keuangan.html" class="tombol-tutup" aria-label="Tutup jendela rekap laporan">
+      <img src="../img/icon-tutup-abu.svg" alt="Tutup" width="16" height="16">
+    </a>
+
+    <div class="modal-header-kiri">
+      <h1>Unduh Laporan QRIS</h1>
+      <p>Siapkan ringkasan transaksi nontunai cabang untuk pembukuan bulanan.</p>
+    </div>
+
+    <form action="laporan-keuangan.html" method="get" class="form-modal">
+      <div class="grup-input">
+        <label for="periode" class="label-kecil">Periode Laporan</label>
+        <select id="periode" class="select-field">
+          <option selected>Bulan Ini (November 2026)</option>
+          <option>7 Hari Terakhir</option>
+          <option>Bulan Lalu (Oktober 2026)</option>
+          <option>Triwulan Terakhir</option>
+        </select>
+      </div>
+
+      <div class="grup-input">
+        <span class="label-kecil">Format Dokumen</span>
+        <div class="pilihan-segmen">
+          <input type="radio" id="format-pdf" name="format-dokumen" checked>
+          <label for="format-pdf">PDF (.pdf)</label>
+          <input type="radio" id="format-excel" name="format-dokumen">
+          <label for="format-excel">CSV (.csv)</label>
+        </div>
+      </div>
+
+      <div class="kotak-info-dokumen">
+        <img src="../img/icon-dokumen-biru.svg" alt="" width="20" height="20">
+        <div>
+          <strong>Ringkasan Isi Laporan</strong>
+          <p>Mencakup rincian seluruh transaksi QRIS lunas, rekap paket layanan, serta total omzet Cabang Malang - Merjosari.</p>
+        </div>
+      </div>
+
+      <button type="submit" class="tombol tombol-utama tombol-penuh">
+        <img src="../img/icon-unduh-putih.svg" alt="" width="16" height="16">
+        <span>Unduh Laporan</span>
+      </button>
+    </form>
+  </div>
+
+  <script src="../data-sinkron.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

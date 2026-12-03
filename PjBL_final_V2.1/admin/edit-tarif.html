@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ubah Tarif Layanan — Go Wash.id Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="halaman-modal">
+  <div class="modal-card modal-card-tarif">
+    <a href="kelola-layanan.html" class="tombol-tutup" aria-label="Tutup jendela ubah tarif">
+      <img src="../img/icon-tutup-abu.svg" alt="Tutup" width="16" height="16">
+    </a>
+
+    <div class="modal-header-kiri">
+      <span class="badge-biru-muda">PENGATURAN TARIF LAYANAN</span>
+      <h1>Ubah Tarif Layanan</h1>
+      <p>Perubahan harga langsung tersinkronisasi ke halaman katalog dan pemesanan pelanggan.</p>
+    </div>
+
+    <form id="form-edit-tarif" class="form-modal">
+      <div class="grup-input">
+        <label for="nama-paket" class="label-kecil">Nama Paket Layanan</label>
+        <input id="nama-paket" type="text" class="input-field" value="Cuci Kering Setrika" required>
+      </div>
+
+      <div class="baris-2-kolom">
+        <div class="grup-input">
+          <label for="kategori" class="label-kecil">Kategori</label>
+          <select id="kategori" class="select-field">
+            <option value="Cuci Kiloan" selected>Cuci Kiloan</option>
+            <option value="Satuan & Dry Clean">Satuan &amp; Dry Clean</option>
+            <option value="Bed Cover & Seprai">Bed Cover &amp; Seprai</option>
+            <option value="Sepatu & Tas">Sepatu &amp; Tas</option>
+          </select>
+        </div>
+
+        <div class="grup-input">
+          <label for="minimal-order" class="label-kecil">Minimal Pesanan</label>
+          <input id="minimal-order" type="text" class="input-field" value="Min. 3 kg">
+        </div>
+      </div>
+
+      <div class="grup-input">
+        <span class="label-kecil">Tarif per Kecepatan Layanan</span>
+        <div class="grid-tarif-2x2">
+          <div class="grup-input">
+            <label for="tarif-reguler" class="teks-sub">Reguler (3 Hari)</label>
+            <div class="input-rp-grup">
+              <span class="prefix-rp">Rp</span>
+              <input id="tarif-reguler" type="text" class="input-rp" value="8000">
+            </div>
+          </div>
+
+          <div class="grup-input">
+            <label for="tarif-oneday" class="teks-sub">1 Hari (24 Jam)</label>
+            <div class="input-rp-grup">
+              <span class="prefix-rp">Rp</span>
+              <input id="tarif-oneday" type="text" class="input-rp" value="10000">
+            </div>
+          </div>
+
+          <div class="grup-input">
+            <label for="tarif-express" class="teks-sub">Cepat (6 Jam)</label>
+            <div class="input-rp-grup">
+              <span class="prefix-rp">Rp</span>
+              <input id="tarif-express" type="text" class="input-rp" value="11000">
+            </div>
+          </div>
+
+          <div class="grup-input">
+            <label for="tarif-quick" class="label-quick-biru">Kilat (3 Jam)</label>
+            <div class="input-rp-grup">
+              <span class="prefix-rp prefix-rp-biru">Rp</span>
+              <input id="tarif-quick" type="text" class="input-rp input-rp-quick" value="12000">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tombol-baris-2">
+        <a href="kelola-layanan.html" class="tombol tombol-sekunder">Batal</a>
+        <button type="submit" class="tombol tombol-utama">
+          <img src="../img/icon-simpan-putih.svg" alt="" width="15" height="15">
+          <span>Simpan</span>
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <script src="../data-sinkron.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

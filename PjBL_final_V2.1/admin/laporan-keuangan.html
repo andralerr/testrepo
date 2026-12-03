@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan Keuangan &amp; QRIS — Go Wash.id Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Red+Hat+Mono:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="sidebar-atas">
+        <div class="sidebar-brand">
+          <div class="sidebar-logo-kiri">
+            <div class="logo-kotak logo-kotak-kecil">
+              <img src="../img/logo.png" alt="Logo Go Wash.id" width="22" height="22">
+            </div>
+            <span class="sidebar-brand-nama">Go Wash.id</span>
+          </div>
+          <span class="badge-portal-admin">Panel Admin</span>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Menu Admin">
+          <a href="dashboard.html" class="menu-item">
+            <img src="../img/icon-dashboard-abu.svg" alt="" width="18" height="18">
+            <span>Ringkasan</span>
+          </a>
+          <a href="kelola-pesanan.html" class="menu-item">
+            <img src="../img/icon-pesanan-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Pesanan</span>
+          </a>
+          <a href="kelola-mesin.html" class="menu-item">
+            <img src="../img/icon-mesin-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Mesin</span>
+          </a>
+          <a href="alokasi-mesin.html" class="menu-item">
+            <img src="../img/icon-alokasi-abu.svg" alt="" width="18" height="18">
+            <span>Alokasi Mesin</span>
+          </a>
+          <a href="kelola-layanan.html" class="menu-item">
+            <img src="../img/icon-tag-abu.svg" alt="" width="18" height="18">
+            <span>Kelola Layanan</span>
+          </a>
+          <a href="pelanggan-kurir.html" class="menu-item">
+            <img src="../img/icon-kurir-abu.svg" alt="" width="18" height="18">
+            <span>Pelanggan &amp; Kurir</span>
+          </a>
+          <a href="laporan-keuangan.html" class="menu-item aktif">
+            <img src="../img/icon-grafik-biru.svg" alt="" width="18" height="18">
+            <span>Laporan Keuangan</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bawah">
+        <div class="kotak-outlet-sidebar">
+          <div class="outlet-sidebar-judul">
+            <img src="../img/icon-toko-biru.svg" alt="" width="15" height="15">
+            <span>Cabang Malang - Merjosari</span>
+          </div>
+          <p class="outlet-sidebar-jam">Buka 07.00–20.00 WIB</p>
+        </div>
+        <a href="../index.html" class="tombol-keluar">
+          <img src="../img/icon-keluar-merah.svg" alt="" width="15" height="15">
+          <span>Keluar</span>
+        </a>
+      </div>
+    </aside>
+
+    <main class="admin-konten">
+      <header class="admin-header">
+        <div>
+          <h1>Laporan Keuangan &amp; Transaksi QRIS</h1>
+          <p>Ringkasan pendapatan nontunai 100% QRIS dan performa omzet mingguan cabang.</p>
+        </div>
+
+        <a href="rekap-laporan.html" class="tombol-admin-putih">
+          <img src="../img/icon-unduh-biru.svg" alt="" width="16" height="16">
+          <span>Unduh Laporan QRIS</span>
+        </a>
+      </header>
+
+      <section class="kpi-grid-3" aria-label="Ringkasan pendapatan">
+        <div class="kpi-card kpi-card-bulat">
+          <div class="kpi-baris-atas">
+            <div class="kolom-kecil">
+              <span class="kpi-label">Omzet Hari Ini</span>
+              <span class="kpi-angka kpi-angka-biru">Rp 1.850.000</span>
+            </div>
+            <div class="ikon-kpi-box ikon-kpi-biru">
+              <img src="../img/icon-qris-utama.svg" alt="" width="20" height="20">
+            </div>
+          </div>
+          <span class="kpi-sub-abu">28 transaksi QRIS lunas</span>
+        </div>
+
+        <div class="kpi-card kpi-card-bulat">
+          <div class="kpi-baris-atas">
+            <div class="kolom-kecil">
+              <span class="kpi-label">Pendapatan Bulan Ini</span>
+              <span class="kpi-angka">Rp 42.650.000</span>
+            </div>
+            <div class="ikon-kpi-box ikon-kpi-hijau">
+              <img src="../img/icon-naik-hijau.svg" alt="" width="20" height="20">
+            </div>
+          </div>
+          <span class="kpi-sub-hijau">+18% dibanding bulan lalu</span>
+        </div>
+
+        <div class="kpi-card kpi-card-bulat">
+          <div class="kpi-baris-atas">
+            <div class="kolom-kecil">
+              <span class="kpi-label">Rata-rata Transaksi</span>
+              <span class="kpi-angka">Rp 66.000</span>
+            </div>
+            <div class="ikon-kpi-box ikon-kpi-abu">
+              <img src="../img/icon-struk-gelap.svg" alt="" width="20" height="20">
+            </div>
+          </div>
+          <span class="kpi-sub-abu">Dominan paket Cepat &amp; Kilat</span>
+        </div>
+      </section>
+
+      <section class="panel-putih">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-judul">Grafik Omzet Mingguan (7 Hari Terakhir)</h2>
+            <p class="teks-sub">Puncak transaksi terjadi di akhir pekan pada hari Sabtu.</p>
+          </div>
+          <span class="badge-biru-muda">100% Nontunai QRIS</span>
+        </div>
+
+        <div class="grafik-batang" aria-label="Grafik omzet 7 hari terakhir">
+          <div class="batang-kolom">
+            <span class="batang-nilai">1,2 jt</span>
+            <div class="batang-isi batang-91"></div>
+            <span class="batang-hari">Sen</span>
+          </div>
+
+          <div class="batang-kolom">
+            <span class="batang-nilai">1,4 jt</span>
+            <div class="batang-isi batang-108"></div>
+            <span class="batang-hari">Sel</span>
+          </div>
+
+          <div class="batang-kolom">
+            <span class="batang-nilai">1,3 jt</span>
+            <div class="batang-isi batang-98"></div>
+            <span class="batang-hari">Rab</span>
+          </div>
+
+          <div class="batang-kolom">
+            <span class="batang-nilai">1,6 jt</span>
+            <div class="batang-isi batang-122"></div>
+            <span class="batang-hari">Kam</span>
+          </div>
+
+          <div class="batang-kolom">
+            <span class="batang-nilai">1,7 jt</span>
+            <div class="batang-isi batang-127"></div>
+            <span class="batang-hari">Jum</span>
+          </div>
+
+          <div class="batang-kolom batang-puncak">
+            <span class="batang-nilai">2,1 jt</span>
+            <div class="batang-isi batang-127"></div>
+            <span class="batang-hari">Sab</span>
+          </div>
+
+          <div class="batang-kolom batang-hari-ini">
+            <span class="batang-nilai">1,85 jt</span>
+            <div class="batang-isi batang-127"></div>
+            <span class="batang-hari">Min</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel-putih-tabel">
+        <div class="panel-header panel-header-border">
+          <div>
+            <h2 class="panel-judul">Riwayat Transaksi QRIS Terbaru</h2>
+            <p class="teks-sub">Pembayaran terverifikasi otomatis melalui QRIS Dinamis Go Wash.id.</p>
+          </div>
+          <a href="rekap-laporan.html" class="link-biru">Unduh Laporan Lengkap &rarr;</a>
+        </div>
+
+        <div class="tabel-scroll">
+          <table class="tabel-admin">
+            <thead>
+              <tr>
+                <th>Kode Pesanan</th>
+                <th>Pelanggan</th>
+                <th>Layanan</th>
+                <th>Waktu Bayar</th>
+                <th>Nominal</th>
+                <th class="rata-kanan">Status Pembayaran</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="teks-mono-biru">#GW-202604</span></td>
+                <td><span class="teks-tebal">Budi Santoso</span></td>
+                <td><span class="teks-sub">Cuci Kering Setrika &bull; Kilat 3 Jam</span></td>
+                <td><span class="teks-sub">Hari ini, 10.16 WIB</span></td>
+                <td><span class="teks-mono">Rp 64.000</span></td>
+                <td class="rata-kanan">
+                  <span class="badge-hijau">
+                    <span class="dot dot-hijau"></span>
+                    <span>Lunas</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="teks-mono-biru">#GW-202605</span></td>
+                <td><span class="teks-tebal">Siti Aminah</span></td>
+                <td><span class="teks-sub">Cuci Kering Lipat &bull; Cepat 6 Jam</span></td>
+                <td><span class="teks-sub">Hari ini, 10.29 WIB</span></td>
+                <td><span class="teks-mono">Rp 45.000</span></td>
+                <td class="rata-kanan">
+                  <span class="badge-hijau">
+                    <span class="dot dot-hijau"></span>
+                    <span>Lunas</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="teks-mono-biru">#GW-202602</span></td>
+                <td><span class="teks-tebal">Andi Pratama</span></td>
+                <td><span class="teks-sub">Bed Cover King &bull; Reguler 3 Hari</span></td>
+                <td><span class="teks-sub">Hari ini, 09.12 WIB</span></td>
+                <td><span class="teks-mono">Rp 35.000</span></td>
+                <td class="rata-kanan">
+                  <span class="badge-hijau">
+                    <span class="dot dot-hijau"></span>
+                    <span>Lunas</span>
+                  </span>
+                </td>
+              </tr>
+
+              <tr>
+                <td><span class="teks-mono-biru">#GW-202607</span></td>
+                <td><span class="teks-tebal">Nadia Putri</span></td>
+                <td><span class="teks-sub">Cuci Kering Setrika &bull; Kilat 3 Jam</span></td>
+                <td><span class="teks-sub">Hari ini, 10.43 WIB</span></td>
+                <td><span class="teks-mono">Rp 52.800</span></td>
+                <td class="rata-kanan">
+                  <span class="badge-hijau">
+                    <span class="dot dot-hijau"></span>
+                    <span>Lunas</span>
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="../data-sinkron.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
